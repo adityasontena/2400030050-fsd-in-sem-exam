@@ -1,0 +1,3 @@
+Create a repository interface named InvoiceRepository inside package com.klef.fsad.exam.repository.
+
+It should extend JpaRepository<Invoice, Integer>.
